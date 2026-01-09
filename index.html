@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Card</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❅</div><div class="snowflake">❆</div><div class="snowflake">❅</div><div class="snowflake">❆</div><div class="snowflake">❅</div><div class="snowflake">❆</div><div class="snowflake">❅</div><div class="snowflake">❆</div><div class="snowflake">❅</div><div class="snowflake">❆</div>
+    </div>
+    <div class="card" id="card">
+        <div class="front">
+            <h1>🎄 <br> Merry Christmas</h1>
+            <p>Tap to Open</p>
+        </div>
+        <div class="inside">
+            <h2 class="typing-text">Wishing you joy, <br>peace & success!</h2>
+            <div class="tree-placeholder">🎄</div>
+        </div>
+    </div>
+
+    <script>
+        const card = document.getElementById("card");
+        card.onclick = () => {
+            card.classList.toggle("open");
+        };
+    </script>
+</body>
+</html>
